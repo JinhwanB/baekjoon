@@ -295,6 +295,7 @@
 [1197번 - 최소 스패닝 트리](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N1197.java)<br>
 [6497번 - 전력난](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N1197.java)<br>
 [16398번 - 행성 연결](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N16398.java)<br>
+[10422번 - 괄호](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N10422.java)<br>
 
 ## Gold5
 
