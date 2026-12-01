@@ -257,6 +257,7 @@
 [1774번 - 우주신과의 교감](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N1774.java)<br>
 [14621번 - 나만 안되는 연애](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N14621.java)<br>
 [1947번 - 선물 전달](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N1947.java)<br>
+[18132번 - 내 이진트리를 돌려줘!!!](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N18132.java)<br>
 
 ## Gold4
 
