@@ -232,6 +232,7 @@
 [11780번 - 플로이드 2](https://github.com/JinhwanB/baekjoon/blob/main/src/gold2/N11780.java)<br>
 [12015번 - 가장 긴 증가하는 부분 수열 2](https://github.com/JinhwanB/baekjoon/blob/main/src/gold2/N12015.java)<br>
 [4195번 - 친구 네트워크](https://github.com/JinhwanB/baekjoon/blob/main/src/gold2/N4195.java)<br>
+[1949번 - 우수 마을](https://github.com/JinhwanB/baekjoon/blob/main/src/gold2/N1949.java)<br>
 
 ## Gold3
 
