@@ -335,3 +335,4 @@
 [14003번 - 가장 긴 증가하는 부분 수열 5](https://github.com/JinhwanB/baekjoon/blob/main/src/platinum5/N14003.java)<br>
 [1413번 - 박스 안의 열쇠](https://github.com/JinhwanB/baekjoon/blob/main/src/platinum5/N1413.java)<br>
 [20531번 - 인간관계](https://github.com/JinhwanB/baekjoon/blob/main/src/platinum5/N20531.java)<br>
+[15647번 - 로스팅하는 엠마도 바리스타입니다](https://github.com/JinhwanB/baekjoon/blob/main/src/platinum5/N15647.java)<br>
