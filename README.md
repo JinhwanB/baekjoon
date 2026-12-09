@@ -263,6 +263,7 @@
 [18132번 - 내 이진트리를 돌려줘!!!](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N18132.java)<br>
 [2533번 - 사회망 서비스(SNS)](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N2533.java)<br>
 [13325번 - 이진 트리](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N13325.java)<br>
+[12784번 - 인하니카 공화국](https://github.com/JinhwanB/baekjoon/blob/main/src/gold3/N12784.java)<br>
 
 ## Gold4
 
