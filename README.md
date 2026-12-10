@@ -305,6 +305,7 @@
 [16398번 - 행성 연결](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N16398.java)<br>
 [10422번 - 괄호](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N10422.java)<br>
 [14267번 - 회사 문화 1](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N14267.java)<br>
+[25515번 - 트리 노드 합의 최댓값](https://github.com/JinhwanB/baekjoon/blob/main/src/gold4/N25515.java)<br>
 
 ## Gold5
 
