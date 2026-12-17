@@ -220,6 +220,7 @@
 [17472번 - 다리 만들기 2](https://github.com/JinhwanB/baekjoon/blob/main/src/gold1/N17472.java)<br>
 [2213번 - 트리의 독립집합](https://github.com/JinhwanB/baekjoon/blob/main/src/gold1/N2213.java)<br>
 [27501번 - RGB트리](https://github.com/JinhwanB/baekjoon/blob/main/src/gold1/N27501.java)<br>
+[11003번 - 최솟값 찾기](https://github.com/JinhwanB/baekjoon/blob/main/src/gold1/N11003.java)<br>
 
 ## Gold2
 
