@@ -330,6 +330,7 @@
 [14588번 - Line Friends (Small)](https://github.com/JinhwanB/baekjoon/blob/main/src/gold5/N14588.java)<br>
 [16928번 - 뱀과 사다리 게임](https://github.com/JinhwanB/baekjoon/blob/main/src/gold5/N16928.java)<br>
 [15681번 - 트리와 쿼리](https://github.com/JinhwanB/baekjoon/blob/main/src/gold5/N15681.java)<br>
+[2166번 - 다각형의 면적](https://github.com/JinhwanB/baekjoon/blob/main/src/gold5/N2166.java)<br>
 
 ## Platinum3
 
